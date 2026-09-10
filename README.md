@@ -2,9 +2,11 @@ Oi! Eu sou Tafany
 
 
 💻 Formação: em  Análise e Desenvolvimento de Sistemas <br/>
-💻 Estudando framework: Laravel
+💻 Desenvolvedora Front-end com experiência no desenvolvimento e manutenção de sites, Landing Pages e aplicações web, atuando com React, TypeScript, JavaScript, WordPress, PHP e tecnologias Front-end.
 
-💡 Conhecimento: React Native, JavaScrip, HTML, CSS,Bootstrap e SCSS <br/>
+Experiência no desenvolvimento de interfaces e aplicações com React, utilizando componentização, criação de componentes reutilizáveis, desenvolvimento responsivo e integração com APIs REST. Atuação na implementação de interfaces a partir de layouts e protótipos do Figma (Figma to Code), transformando designs em componentes e páginas responsivas.
+
+💡 Conhecimento: HTML5, CSS3, SCSS, JavaScript, TypeScript, Tailwind CSS e Bootstrap <br/>
 💡 banco: Mysql, FireBase
 
 👀 Desenvolvendo habilidades em Laravel
